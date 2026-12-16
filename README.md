@@ -131,7 +131,7 @@ Dockerfile               # nginx image serving docs/.vitepress/dist
 
 ## Documentation
 
-- [Published site](https://docs.iqkv.site)
+- [Published site](https://docs.demo.iqkv.com)
 - [Site config](./docs/.vitepress/config.mts)
 - [Agent guide](./AGENTS.md)
 - [Commit convention](./.github/COMMIT_CONVENTION.md)
