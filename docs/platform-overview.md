@@ -10,8 +10,8 @@ Whether you're a solo founder or running a platform for thousands, IQKV has you 
 
 | App                | URL             | Who is this for?                                                                     |
 | ------------------ | --------------- | ------------------------------------------------------------------------------------ |
-| **Tenant App**     | app.iqkv.site   | Your customers and team members — this is where they live and work every day         |
-| **Platform Admin** | admin.iqkv.site | You and your operators — manage the entire platform, users, and billing in one place |
+| **Tenant App**     | app.demo.iqkv.com   | Your customers and team members — this is where they live and work every day         |
+| **Platform Admin** | admin.demo.iqkv.com | You and your operators — manage the entire platform, users, and billing in one place |
 
 ---
 
@@ -65,7 +65,7 @@ Inside organizations, we keep things simple but secure:
 
 ## Getting started takes 5 minutes (seriously)
 
-1. Head over to [app.iqkv.site](https://app.iqkv.site)
+1. Head over to [app.demo.iqkv.com](https://app.demo.iqkv.com)
 2. Click "Sign up" and enter your info
 3. Verify your email (we promise we won't spam you!)
 4. Boom — you're in your personal workspace

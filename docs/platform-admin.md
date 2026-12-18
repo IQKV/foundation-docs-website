@@ -1,6 +1,6 @@
 # The Platform Admin Console: Your Control Center
 
-Welcome to [admin.iqkv.site](https://admin.iqkv.site) — your one-stop shop for managing your entire iQ Key Value Platform. This is where operators like you keep things running smoothly, help your users, and watch your business grow.
+Welcome to [admin.demo.iqkv.com](https://admin.demo.iqkv.com) — your one-stop shop for managing your entire iQ Key Value Platform. This is where operators like you keep things running smoothly, help your users, and watch your business grow.
 
 ---
 
@@ -8,7 +8,7 @@ Welcome to [admin.iqkv.site](https://admin.iqkv.site) — your one-stop shop for
 
 ### Signing in
 
-Head to [admin.iqkv.site](https://admin.iqkv.site) and use your operator credentials to sign in. Regular tenant users won't have access here — only accounts with the special "PLATFORM_ADMIN" role can log in.
+Head to [admin.demo.iqkv.com](https://admin.demo.iqkv.com) and use your operator credentials to sign in. Regular tenant users won't have access here — only accounts with the special "PLATFORM_ADMIN" role can log in.
 
 ### Quick note on session security
 

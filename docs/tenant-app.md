@@ -1,6 +1,6 @@
 # The Tenant App: Your Workspace Home
 
-This is where the magic happens. Whether you're working solo or with a team, [app.iqkv.site](https://app.iqkv.site) gives you everything you need to stay organized and productive.
+This is where the magic happens. Whether you're working solo or with a team, [app.demo.iqkv.com](https://app.demo.iqkv.com) gives you everything you need to stay organized and productive.
 
 ---
 
@@ -10,7 +10,7 @@ This is where the magic happens. Whether you're working solo or with a team, [ap
 
 Getting started takes less time than making a cup of coffee! Just:
 
-1. Go to [app.iqkv.site](https://app.iqkv.site) and click "Sign up"
+1. Go to [app.demo.iqkv.com](https://app.demo.iqkv.com) and click "Sign up"
 2. Enter your name, email, and a strong password (we'll help you make it secure!)
 3. We'll send you a quick verification email — click the link to confirm it's you
 4. That's it! You're now in your brand-new personal workspace

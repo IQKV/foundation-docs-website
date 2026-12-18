@@ -4,7 +4,7 @@ User-facing documentation site for the iQ Key Value platform. VitePress renders 
 
 ## About
 
-This repository holds the published user documentation — the platform overview, the tenant app guide, and the operator manual. It is separate from the products it documents: `foundation-ui-app` (tenant app at `app.iqkv.site`), `foundation-ui-platform-admin` (operator console at `admin.iqkv.site`), and `foundation-ui-saas-landing-kit` (marketing site).
+This repository holds the published user documentation — the platform overview, the tenant app guide, and the operator manual. It is separate from the products it documents: `foundation-ui-app` (tenant app at `app.demo.iqkv.com`), `foundation-ui-platform-admin` (operator console at `admin.demo.iqkv.com`), and `foundation-ui-saas-landing-kit` (marketing site).
 
 Content is plain Markdown under `docs/`; navigation, search and footer come from `docs/.vitepress/config.mts`; the theme is the VitePress default theme plus a local `style.css` override layer. The build output is a static site with no server-side runtime.
 
@@ -14,8 +14,8 @@ Content is plain Markdown under `docs/`; navigation, search and footer come from
 | ------------------------ | ------------------------------------------------------------------------------------------------------------------------------------ |
 | **Home**                 | VitePress home layout — hero, three value cards, and CTAs into the platform overview and the two app guides                          |
 | **Platform overview**    | Platform introduction: the two apps and who they are for, tenant app capabilities, admin capabilities, workspace models              |
-| **Tenant app guide**     | End-user walkthrough of `app.iqkv.site` — sign-up and email verification, sign-in and workspace selection, password reset, dashboard |
-| **Platform admin guide** | Operator manual for `admin.iqkv.site` — operator sign-in and session rules, dashboard stats, user and organization management        |
+| **Tenant app guide**     | End-user walkthrough of `app.demo.iqkv.com` — sign-up and email verification, sign-in and workspace selection, password reset, dashboard |
+| **Platform admin guide** | Operator manual for `admin.demo.iqkv.com` — operator sign-in and session rules, dashboard stats, user and organization management        |
 | **Navigation**           | Top nav (Home, Platform Overview, User Guides dropdown, demo site) and a Documentation sidebar, both defined in `config.mts`         |
 | **Search**               | Built-in VitePress local (offline) search provider — no external service                                                             |
 | **Edit links**           | "Edit this page" links point at this repository                                                                                      |
@@ -29,8 +29,8 @@ Content is plain Markdown under `docs/`; navigation, search and footer come from
 | ----------------- | --------------------------- | --------------------------------------------------------- |
 | Home              | `docs/index.md`             | VitePress home layout — hero and feature cards            |
 | Platform overview | `docs/platform-overview.md` | Platform introduction, the two apps, and workspace models |
-| Tenant app        | `docs/tenant-app.md`        | End-user guide for `app.iqkv.site`                        |
-| Platform admin    | `docs/platform-admin.md`    | Operator guide for `admin.iqkv.site`                      |
+| Tenant app        | `docs/tenant-app.md`        | End-user guide for `app.demo.iqkv.com`                        |
+| Platform admin    | `docs/platform-admin.md`    | Operator guide for `admin.demo.iqkv.com`                      |
 
 Every page is Markdown under `docs/`, and each one is registered in the `sidebar` array in `docs/.vitepress/config.mts`. URLs keep the `.html` suffix (`cleanUrls: false`).
 
