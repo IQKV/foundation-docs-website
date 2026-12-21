@@ -18,7 +18,7 @@ export default defineConfig({
           { text: "Platform Admin", link: "/platform-admin" },
         ],
       },
-      { text: "Demo Site", link: "https://www.iqkv.site" },
+      { text: "Demo Site", link: "https://demo.iqkv.com" },
     ],
 
     sidebar: [
