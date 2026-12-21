@@ -8,8 +8,8 @@ Imagine spending months building login screens, billing systems, and team manage
 
 Whether you're a solo founder or running a platform for thousands, IQKV has you covered with two dedicated experiences:
 
-| App                | URL             | Who is this for?                                                                     |
-| ------------------ | --------------- | ------------------------------------------------------------------------------------ |
+| App                | URL                 | Who is this for?                                                                     |
+| ------------------ | ------------------- | ------------------------------------------------------------------------------------ |
 | **Tenant App**     | app.demo.iqkv.com   | Your customers and team members — this is where they live and work every day         |
 | **Platform Admin** | admin.demo.iqkv.com | You and your operators — manage the entire platform, users, and billing in one place |
 
