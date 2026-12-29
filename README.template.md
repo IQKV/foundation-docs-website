@@ -1,54 +1,77 @@
-# Project Name
-
-<!-- TEMPLATE: Replace the title above. Remove this comment block when done. -->
-
-<details>
-  <summary><strong>How to use this template (click to expand)</strong></summary>
-
-1. Replace the title with your site name.
-2. Update the short description below.
-3. Add CI/license badges after the title.
-4. Fill in each section with real content; remove placeholder text.
-5. Delete this guidance block when finished.
-
-</details>
+# Your Docs Site Name
 
 Short description of what this site documents and who it is for.
 
-<!-- Badge examples (optional):
-![CI](https://img.shields.io/github/actions/workflow/status/ORG/REPO/build-nodejs-project.yml?label=CI)
-![License](https://img.shields.io/github/license/ORG/REPO)
--->
+![CI](https://img.shields.io/github/actions/workflow/status/IQKV/YOUR-REPO/build-nodejs-project.yml?label=CI)
+![License](https://img.shields.io/github/license/IQKV/YOUR-REPO)
 
-## About
+---
 
-Describe the purpose of the site, the products it documents, and how nav and sidebar are structured.
+## What this site covers
 
-## Feature Status
+<!-- Describe the product(s) this site documents and the audience it serves. -->
+
+This documentation site ships with four pre-built guides covering the full iQ Key Value
+platform. Each guide is a plain Markdown file under `docs/` — edit the content, register
+new pages in the sidebar, and the site rebuilds.
+
+**Platform overview** — introduces the platform, the two applications it ships with
+(the tenant-facing app and the platform admin console), and how workspace models work.
+
+**Tenant app guide** — end-user walkthrough covering sign-up and email verification,
+sign-in and workspace selection, password reset, and the dashboard.
+
+**Platform admin guide** — operator manual covering admin sign-in and session rules,
+the dashboard metrics, and user and organization management.
+
+**Home page** — VitePress home layout with a hero section, three value cards, and
+calls to action into the overview and the two app guides.
+
+---
+
+## Feature status
 
 | Feature | Status | Notes |
 | ------- | ------ | ----- |
-|         |        |       |
+| Home landing page | Done | Hero + feature cards |
+| Platform overview | Done | |
+| Tenant app guide | Done | |
+| Platform admin guide | Done | |
+| Top nav and sidebar | Done | |
+| Local search | Done | Offline, no external service |
+| GitHub edit links | Done | |
+| Custom stylesheet overrides | Done | |
+| Dev container (Node 22) | Done | |
+| Static build + nginx image | Done | |
+| Release automation | Done | release-it + conventional changelog |
+
+---
+
+## Adding content
+
+- Add or edit guides as Markdown files in `docs/`.
+- Register every new page in the `sidebar` array in `docs/.vitepress/config.mts` — an
+  unregistered page is unreachable from the navigation.
+- Use frontmatter (`prev` / `next`) where in-page navigation needs explicit control.
+- Theme overrides go in `docs/.vitepress/theme/` (`style.css`).
+- Run `pnpm docs:build` to verify the site builds before merging.
+
+---
 
 ## Tech Stack
 
-- VitePress 1.6 (static output) · Vue 3.5
+- VitePress 1.6 · Vue 3.5
 - TypeScript for config and theme entry points
 - OxFmt · OxLint · Stylelint
 - Husky · lint-staged · commitlint · release-it
 
-Markdown content lives in `docs/`; navigation is declared in `docs/.vitepress/config.mts`. See [AGENTS.md](AGENTS.md).
-
-## Prerequisites
-
-- Node.js LTS (22.x)
-- pnpm `10.33.2`
+---
 
 ## Quick Start
 
 ```bash
-git clone https://github.com/IQKV/<repo>.git
-cd <repo>
+git clone https://github.com/IQKV/YOUR-REPO.git
+cd YOUR-REPO
 
 pnpm install
 
@@ -56,59 +79,15 @@ pnpm docs:dev
 # → http://localhost:5173
 ```
 
-## Scripts
-
-```bash
-pnpm docs:dev            # VitePress dev server (http://localhost:5173)
-pnpm docs:build          # Static output to docs/.vitepress/dist/
-pnpm docs:preview        # Preview the production build
-pnpm lint                # oxfmt check
-pnpm formatter:write     # oxfmt write
-pnpm lint:stylelint      # Stylelint for CSS/SCSS
-```
-
-## Project Structure
-
-```
-docs/
-├── .vitepress/
-│   ├── config.mts       # Site config — title, nav, sidebar, search, footer
-│   └── theme/           # Theme entry + style.css overrides
-├── index.md             # Home page
-└── <guide>.md           # Guides, registered in the sidebar
-.devcontainer/           # Node 22 dev container
-Dockerfile               # nginx image serving docs/.vitepress/dist
-```
-
-## Deployment
-
-`pnpm docs:build` writes a static site to `docs/.vitepress/dist/`. Serve it from any static host, or from the provided `Dockerfile` (nginx), which copies that directory into the image and needs no Node.js runtime.
-
-## Documentation
-
-- [Site config](./docs/.vitepress/config.mts)
-- [Agent guide](./AGENTS.md)
-- [Commit convention](./.github/COMMIT_CONVENTION.md)
-- [Security policy](./.github/SECURITY.md)
-
-## License
-
-See [LICENSE](LICENSE).
-
-## Contributing
-
-See [Contributing Guidelines](.github/CONTRIBUTING.md) and [Code of Conduct](.github/CODE_OF_CONDUCT.md).
+For setup details, scripts, and deployment see the
+[developer README](README.boilerplate.md).
 
 ---
 
-<details>
-  <summary><strong>Pre-publish checklist (remove before merging)</strong></summary>
+## License
 
-- [ ] Title and description updated
-- [ ] Badges added
-- [ ] Feature Status table populated
-- [ ] New pages registered in the `sidebar` array in `docs/.vitepress/config.mts`
-- [ ] Project structure reflects the actual pages
-- [ ] Links verified
+MIT — see [LICENSE](LICENSE).
 
-</details>
+## Contributing
+
+[Contributing Guidelines](.github/CONTRIBUTING.md) · [Code of Conduct](.github/CODE_OF_CONDUCT.md)

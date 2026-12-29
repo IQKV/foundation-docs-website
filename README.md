@@ -2,6 +2,9 @@
 
 User-facing documentation site for the iQ Key Value platform. VitePress renders the Markdown in `docs/` into a static site.
 
+![CI](https://img.shields.io/github/actions/workflow/status/IQKV/foundation-docs-website/build-nodejs-project.yml?label=CI)
+![License](https://img.shields.io/github/license/IQKV/foundation-docs-website)
+
 ## About
 
 This repository holds the published user documentation — the platform overview, the tenant app guide, and the operator manual. It is separate from the products it documents: `foundation-ui-app` (tenant app at `app.demo.iqkv.com`), `foundation-ui-platform-admin` (operator console at `admin.demo.iqkv.com`), and `foundation-ui-saas-landing-kit` (marketing site).
