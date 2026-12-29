@@ -31,19 +31,19 @@ calls to action into the overview and the two app guides.
 
 ## Feature status
 
-| Feature | Status | Notes |
-| ------- | ------ | ----- |
-| Home landing page | Done | Hero + feature cards |
-| Platform overview | Done | |
-| Tenant app guide | Done | |
-| Platform admin guide | Done | |
-| Top nav and sidebar | Done | |
-| Local search | Done | Offline, no external service |
-| GitHub edit links | Done | |
-| Custom stylesheet overrides | Done | |
-| Dev container (Node 22) | Done | |
-| Static build + nginx image | Done | |
-| Release automation | Done | release-it + conventional changelog |
+| Feature                     | Status | Notes                               |
+| --------------------------- | ------ | ----------------------------------- |
+| Home landing page           | Done   | Hero + feature cards                |
+| Platform overview           | Done   |                                     |
+| Tenant app guide            | Done   |                                     |
+| Platform admin guide        | Done   |                                     |
+| Top nav and sidebar         | Done   |                                     |
+| Local search                | Done   | Offline, no external service        |
+| GitHub edit links           | Done   |                                     |
+| Custom stylesheet overrides | Done   |                                     |
+| Dev container (Node 24)     | Done   |                                     |
+| Static build + nginx image  | Done   |                                     |
+| Release automation          | Done   | release-it + conventional changelog |
 
 ---
 
