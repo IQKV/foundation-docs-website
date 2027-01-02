@@ -40,7 +40,7 @@ export default defineConfig({
     ],
     footer: {
       message: "Released under the MIT License.",
-      copyright: "Copyright © 2026 iQ Key Value Platform",
+      copyright: "Copyright © 2027 iQ Key Value Platform",
     },
 
     editLink: {
