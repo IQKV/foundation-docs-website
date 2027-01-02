@@ -6,7 +6,7 @@ Imagine spending months building login screens, billing systems, and team manage
 
 ## Two ways to use IQKV
 
-Whether you're a solo founder or running a platform for thousands, IQKV has you covered with two dedicated experiences:
+Whether you're a solo founder or running a platform for thousands, iQ Key Value has you covered with two dedicated experiences:
 
 | App                | URL                 | Who is this for?                                                                     |
 | ------------------ | ------------------- | ------------------------------------------------------------------------------------ |
@@ -98,7 +98,7 @@ Why you'll love it:
 
 ### Single-tenant: Your dedicated platform, your rules
 
-For businesses that need total control, we'll spin up an entire IQKV instance just for you. No shared resources, no compromises.
+For businesses that need total control, we'll spin up an entire iQ Key Value instance just for you. No shared resources, no compromises.
 
 Perfect for:
 
@@ -159,11 +159,11 @@ We've already done the heavy lifting on all the stuff that takes months to build
 
 ## Here's the secret: We use boring, reliable tech so you don't have to care
 
-We built IQKV on microservices and Kubernetes, but you don't need to know what that means. For you, it just translates to benefits:
+We built iQ Key Value on microservices and Kubernetes, but you don't need to know what that means. For you, it just translates to benefits:
 
 ### Microservices (a team of specialists, not one overworked person)
 
-Instead of one big, fragile app, IQKV is made of small, focused services. For you:
+Instead of one big, fragile app, iQ Key Value is made of small, focused services. For you:
 
 - **Updates without downtime**: We can add new features or fix issues without taking the whole platform down
 - **More reliable**: If one small part has a hiccup, everything else keeps working
@@ -183,7 +183,7 @@ Kubernetes is like a super-smart manager for our services. For you:
 
 ## Quick tips to get the most out of IQKV
 
-Here are some of our favorite hacks to make your IQKV experience even better:
+Here are some of our favorite hacks to make your iQ Key Value experience even better:
 
 ### For workspace owners
 

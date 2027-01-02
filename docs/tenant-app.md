@@ -107,7 +107,7 @@ You don't need a subscription for your personal workspace. Billing only applies 
 
 ---
 
-## Account settings: Make IQKV yours
+## Account settings: Make iQ Key Value yours
 
 Access this anytime from the user menu in the top-right corner.
 
@@ -188,7 +188,7 @@ We take your security seriously:
 ### Staying secure
 
 - Always verify your email address — it unlocks all the features!
-- Use a strong, unique password for IQKV (don't reuse the same one from other sites!)
+- Use a strong, unique password for iQ Key Value (don't reuse the same one from other sites!)
 - If you think someone has accessed your account without permission, sign out of all devices right away
 - Never share your password with anyone — not even us!
 
